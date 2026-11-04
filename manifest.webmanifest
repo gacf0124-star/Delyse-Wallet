@@ -1,0 +1,33 @@
+{
+ "id": "./",
+ "name": "Delyse Wallet",
+ "short_name": "Delyse Wallet",
+ "description": "Ghi chi tiêu nhanh bằng chữ hoặc giọng nói, theo dõi ngân sách tháng và đồng bộ giữa điện thoại và máy tính.",
+ "lang": "vi",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#ffd8b4",
+ "theme_color": "#404040",
+ "icons": [
+  {
+   "src": "a/192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "a/512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "a/m512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
