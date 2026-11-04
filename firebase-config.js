@@ -14,4 +14,11 @@
    };
    Để null = dùng tài khoản quản trị nội bộ (Delyse + mật khẩu quản trị Delyse House).
    Các bản cập nhật app sau này KHÔNG gửi kèm file này, nên cấu hình của bạn không bị ghi đè. */
-window.DELYSE_FIREBASE = null;
+window.DELYSE_FIREBASE = {
+  apiKey: "AIzaSyCJ3ereNHrPKcTX5LCqGX9DZIFuzzHKY6k",
+  authDomain: "delyse-wallet.firebaseapp.com",
+  projectId: "delyse-wallet",
+  storageBucket: "delyse-wallet.firebasestorage.app",
+  messagingSenderId: "617442993729",
+  appId: "1:617442993729:web:951b3199996cde066688c0"
+};
