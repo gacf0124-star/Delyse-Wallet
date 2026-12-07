@@ -2,7 +2,7 @@
  "id": "./",
  "name": "Delyse Wallet",
  "short_name": "Delyse Wallet",
- "description": "Ghi chi tiêu và thu nhập bằng chữ hoặc giọng nói, theo dõi ngân sách, xem tiền thu từ Delyse Day.",
+ "description": "Ghi chi tiêu và thu nhập bằng chữ hoặc giọng nói, theo dõi ngân sách, xem tiền thu từ Delyse Worker.",
  "lang": "vi",
  "start_url": "./",
  "scope": "./",
