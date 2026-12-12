@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Delyse//Delyse Wallet//VI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Delyse Wallet
+BEGIN:VEVENT
+UID:delyse-wallet-nhac-ghi-chi-tieu-23h@gacf0124-star.github.io
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T160000Z
+DURATION:PT5M
+RRULE:FREQ=DAILY
+SUMMARY:Ghi chi tiêu hôm nay
+DESCRIPTION:Mở Delyse Wallet\, bấm 🎤 và đọc các khoản đã ch
+ i hôm nay.
+URL:https://gacf0124-star.github.io/Delyse-Wallet/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ghi chi tiêu hôm nay
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
